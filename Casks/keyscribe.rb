@@ -1,6 +1,6 @@
 cask "keyscribe" do
-  version "0.10.4"
-  sha256 "262cf9017f9f1f77cbb609e675a489636801183b170333f51d7a3192dffbfe02"
+  version "0.10.5"
+  sha256 "4343f4eb96014ed86150707702e8e9c6ca1fb6f5c1f1ef5cfe2183c46503f02a"
 
   url "https://github.com/rsperko/keyscribe/releases/download/v#{version}/KeyScribe-#{version}.dmg"
   name "KeyScribe"
